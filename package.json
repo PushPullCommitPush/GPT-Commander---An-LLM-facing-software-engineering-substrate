@@ -5,13 +5,16 @@
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "gpt-desktop-commander": "dist/index.js"
+    "gpt-desktop-commander": "dist/index.js",
+    "ollama-mcp": "dist/ollama-mcp.js"
   },
   "scripts": {
     "build": "tsc",
     "lint": "tsc -p tsconfig.json --noEmit",
     "dev": "tsx src/index.ts",
+    "dev:ollama": "tsx src/ollama-mcp.ts",
     "start": "node dist/index.js",
+    "start:ollama": "node dist/ollama-mcp.js",
     "dev:sse": "tsx src/sse.ts",
     "start:sse": "node dist/sse.js",
     "clean": "rm -rf dist"

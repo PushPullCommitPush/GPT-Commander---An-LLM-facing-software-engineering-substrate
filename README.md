@@ -73,6 +73,26 @@ node dist/sse.js
 
 ---
 
+## Ollama MCP (optional)
+This repo includes a standalone MCP server that exposes local Ollama via tools.
+
+```bash
+npm run build
+OLLAMA_HOST="http://127.0.0.1:11434" node dist/ollama-mcp.js
+```
+
+Tools:
+- `ollama_list_models`
+- `ollama_show_model`
+- `ollama_generate`
+- `ollama_chat`
+
+Optional env:
+- `OLLAMA_HOST` (default `http://127.0.0.1:11434`)
+- `OLLAMA_TIMEOUT_MS` (default `120000`)
+
+---
+
 ## Configuration
 Default config is created at `~/.gpt-desktop-commander/config.json`.
 
