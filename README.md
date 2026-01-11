@@ -93,6 +93,14 @@ Optional env:
 
 ---
 
+## OpenWebUI tool (sparse + CLI)
+OpenWebUI Function plugin that bridges to Commander MCP with a minimal tool list plus CLI wrappers.
+
+- File: `openwebui/commander_mcp_bridge.py`
+- Setup: `openwebui/README.md`
+
+---
+
 ## Configuration
 Default config is created at `~/.gpt-desktop-commander/config.json`.
 
