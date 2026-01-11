@@ -1,0 +1,41 @@
+{
+  "name": "gpt-desktop-commander-mcp",
+  "version": "0.1.0",
+  "description": "Secure Desktop Commander MCP server for GPT Desktop and other MCP clients",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "gpt-desktop-commander": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "dev:sse": "tsx src/sse.ts",
+    "start:sse": "node dist/sse.js",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "mcp",
+    "desktop",
+    "commander",
+    "gpt",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "ws": "^8.19.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
